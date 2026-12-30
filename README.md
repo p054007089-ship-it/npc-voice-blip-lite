@@ -8,12 +8,12 @@ Zero-dependency Python 3.9+ deterministic dialogue voice-blip synthesizer (16-bi
 <p align="center">
   <strong><a href="https://p054007089.itch.io/npc-dialogue-voice-blip-studio" target="_blank" rel="noopener">Try the Free Browser Studio on itch.io</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/npc-dialogue-voice-blip-studio/LAUNCH" target="_blank" rel="noopener">Pro Studio: 16 Voices + Batch CSV + Blip Banks + Godot 4 / Unity Cues ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
+  <a href="https://hocheung5.gumroad.com/l/npc-dialogue-voice-blip-studio" target="_blank" rel="noopener">Pro Studio: 16 Voices + Batch CSV + Blip Banks + Godot 4 / Unity Cues ($1.99 One-Time)</a>
 </p>
 
 ## Lite vs. Pro
 
-| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 w/ `LAUNCH`, Reg. $6.99)](https://hocheung5.gumroad.com/l/npc-dialogue-voice-blip-studio/LAUNCH) |
+| Capability | Lite (this repo, MIT) | [Pro Studio ($1.99 One-Time)](https://hocheung5.gumroad.com/l/npc-dialogue-voice-blip-studio) |
 | :--- | :---: | :---: |
 | Deterministic pure-math DSP WAV synthesis (44.1 kHz, DC-centered) | Included | Included |
 | Starter CC0 character voice presets | `4` voices | **`16` voices** |
